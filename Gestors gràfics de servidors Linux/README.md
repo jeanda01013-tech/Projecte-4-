@@ -86,9 +86,3 @@ Dins la carpeta del projecte cal lliurar:
 - El fitxer `README.md`.
 - Les tres guies individuals amb el nom de l'autor.
 - L'enllaç a la presentació final.
-
-## Presentació final
-
-🔗 **Enllaç:** [https://claude.ai/artifact/NzXHq7eTGZrg2JEcDWZwNo](https://claude.ai/artifact/NzXHq7eTGZrg2JEcDWZwNo)
-
-La presentació s'ha de compartir des de Claude perquè el professor la pugui obrir. També es pot exportar en PDF o PPTX.
